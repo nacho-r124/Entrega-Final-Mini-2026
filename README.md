@@ -1,6 +1,6 @@
 # Procesamiento de Lenguaje Natural
 
-Portada del proyecto académico de Procesamiento de Lenguaje Natural (PLN). Este repositorio integra fundamentos teóricos, experimentos prácticos en Jupyter Notebook y recursos reproducibles organizados en seis módulos progresivos.
+Este repositorio integra fundamentos teóricos, experimentos prácticos en Jupyter Notebook y recursos reproducibles organizados en seis módulos progresivos.
 
 ## Tabla de contenidos
 
