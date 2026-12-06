@@ -1,0 +1,20 @@
+# Dependencias para ejecutar los cuadernos (probado con Python 3.11–3.13)
+numpy
+pandas
+scipy
+matplotlib
+seaborn
+scikit-learn
+nltk
+spacy
+tensorflow
+gensim
+vaderSentiment
+ucimlrepo
+jupyter
+# Modelos de spaCy en español (se instalan aparte):
+#   python -m spacy download es_core_news_sm
+#   python -m spacy download es_core_news_md
+# torch
+# transformers
+# accelerate
