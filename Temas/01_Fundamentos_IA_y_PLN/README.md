@@ -2,7 +2,7 @@
 
 [⬅ Volver al índice](../README.md)
 
-![Infografía del módulo](../infografias/01_fundamentos_ia_pln.png)
+![Infografía del módulo](../Infografias/01_fundamentos_ia_pln.png)
 
 ## Cuadernos
 
