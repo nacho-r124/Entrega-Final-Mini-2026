@@ -1,15 +1,6 @@
 # 02 · Preprocesamiento y morfología
 
-[⬅ Volver al índice](../README.md)
-
-![Infografía del módulo](../infografias/02_preprocesamiento_morfologia.png)
-
-## Cuadernos
-
-| Cuaderno | Contenido | Abrir en Colab |
-|---|---|---|
-| [`02_01_segmentacion_oraciones_nltk_vs_spacy.ipynb`](02_01_segmentacion_oraciones_nltk_vs_spacy.ipynb) | Segmentación de oraciones con Punkt (NLTK) y spaCy, comparación de tiempos (Parcial 1.1). | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/nacho-r124/Proyecto-Final-PLN/blob/main/02_Preprocesamiento_y_Morfologia/02_01_segmentacion_oraciones_nltk_vs_spacy.ipynb) |
-| [`02_02_stemming_lematizacion_pos.ipynb`](02_02_stemming_lematizacion_pos.ipynb) | Stemming Snowball vs. lematización spaCy, clases de equivalencia y POS (ejemplo propio). | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/nacho-r124/Proyecto-Final-PLN/blob/main/02_Preprocesamiento_y_Morfologia/02_02_stemming_lematizacion_pos.ipynb) |
+![Infografía del módulo](../../Infografias/02_preprocesamiento_morfologia.png)
 
 ## Desarrollo teórico
 
