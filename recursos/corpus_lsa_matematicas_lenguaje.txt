@@ -1,0 +1,10 @@
+La matriz tiene valores singulares no negativos
+La descomposición en valores singulares factoriza una matriz
+El rango de una matriz es el número de valores singulares distintos de cero
+La probabilidad condicional se calcula con el teorema de Bayes
+Naive Bayes supone independencia condicional entre palabras
+El suavizado de Laplace evita probabilidades cero
+Un token es una unidad mínima del texto
+La tokenización separa el texto en palabras
+Las stopwords son palabras muy frecuentes sin contenido
+La lematización reduce cada palabra a su forma de diccionario

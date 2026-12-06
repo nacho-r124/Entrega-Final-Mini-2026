@@ -1,14 +1,6 @@
 # 01 · Fundamentos de IA y PLN
 
-[⬅ Volver al índice](../README.md)
-
-![Infografía del módulo](../Infografias/01_fundamentos_ia_pln.png)
-
-## Cuadernos
-
-| Cuaderno | Contenido | Abrir en Colab |
-|---|---|---|
-| [`01_automatas_y_lenguajes_formales.ipynb`](01_automatas_y_lenguajes_formales.ipynb) | AFD que reconoce risas, equivalencia con expresiones regulares y chatbot de saludos por patrones (ejemplo propio). | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/nacho-r124/Proyecto-Final-PLN/blob/main/01_Fundamentos_IA_y_PLN/01_automatas_y_lenguajes_formales.ipynb) |
+![Infografía del módulo](../../Infografias/01_fundamentos_ia_pln.png)
 
 ## Desarrollo teórico
 
